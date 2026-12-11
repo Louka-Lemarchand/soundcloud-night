@@ -1,0 +1,15 @@
+/dist/
+/target/
+/src-tauri/target/
+
+# Secrets locaux
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Sauvegardes locales
+*.bak
